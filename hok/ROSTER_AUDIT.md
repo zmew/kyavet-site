@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-11-28（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-11-29（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,14 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-11-29：墨子・張良の技能・数値照合
+- **墨子（ID86）**：[英語技能](https://hub-game.com/hok/en/heroes/mozi)・[日本語](https://hub-game.com/hok/ja/heroes/mozi)・[HoKStats](https://hokstats.gg/heroes/mozi/)を11/29閲覧。通常攻撃4回目の0.75秒ノックバック、盾最大3段、S2の1秒スタン・4秒領域、ULT最大3.3秒の障壁を登録。S1/ULTのLv別CDと全アクティブ技の資料掲載基礎値を記録。S2は表示CD7秒のみで全Lv値は未確認。2026-01-08のS2消費MP50→40と整合。Camp統計は11/06のMid、Roamは外部掲載。8/28取得のローム参考装備1構成・アルカナ・スペルを登録し、Mid装備の最適性は未照合。
+- **張良（ID69）**：[英語技能](https://hub-game.com/hok/en/heroes/zhang-liang)・[日本語](https://hub-game.com/hok/ja/heroes/zhang-liang)・[HoKStats](https://hokstats.gg/heroes/liang/)を11/29閲覧。パッシブ確定ダメージ、S1障壁と再接触の制約、S2の視界・最大2領域・3ストック・補充12秒、ULTの2.2秒抑圧と完遂条件を記録。S1/ULTのLv別CDと各技基礎値を登録。S2のLv別CD、CC耐性と抑圧の相互作用、パッシブ中間Hero Lvは未確認。8/28取得Mid参考装備2構成・アルカナ・スペルを登録。相性資料でMulanが有利・不利両方にあるため保留。
+- **動画**：[墨子／2Familton](https://www.youtube.com/watch?v=GZDU1jq_cXs)（2025-02-17、非公式）、[張良／Honor of Kings South Asia Official](https://www.youtube.com/watch?v=RzO6SKntUa8)（2024-03-16、地域公式を名乗るチャンネル・認証未確認）をタイトル・説明欄で確認。両方旧版で本編・最新仕様一致は未照合。公式認証済み技能動画の完了件数には含めない。
+- **ロスター・パッチ**：[HoK Hub一覧](https://hub-game.com/hok/en/heroes)は120候補、[調整一覧](https://hub-game.com/hok/en/patches)の最新掲載は11/17で今回2体は対象外。[公式英語ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は動的UIで全名簿抽出不可。外部全件名寄せは11/27照合結果を維持（今回独立した全件再名寄せは未実施）。公式常設人数・試用区分は未確定。
+- **再取得後の進捗**：候補120、ID・英語名重複0、参考レーン120、技能概要36/120（+2）、Lv別数値・CDの一部以上30/120（+2）、個別動画リンク9体（+2、非公式・認証未確認も含む）、完全検証0。概要残84、数値一部も未照合90。
+- **保存・公開**：[c5c93ac](https://github.com/zmew/kyavet-site/commit/c5c93ac24d94fcb1d44da7b00132abd2a9626145)を保存後に再取得し全文一致。JSON・ID/英語名の一意性・数値表列数を保存前確認。変更キャラ2体のみ、CSS不変、JSは制作日表記のみ変更。実行時検査・スマホ実機は未確認。独自ドメイン・代替Pages URL・Actions画面はWeb取得不可、PR用Actions取得は空のためデプロイ未確認。コミット差分はhok/index.htmlのみ、MLBBは変更なし。
 
 ## 2026-11-28：王昭君・小喬の技能・数値照合
 - **王昭君（ID103）**：[英語技能・装備](https://hub-game.com/hok/en/heroes/wang-zhaojun)、[日本語名称](https://hub-game.com/hok/ja/heroes/wang-zhaojun)、[HoKStats](https://hokstats.gg/heroes/wang-zhaojun/)を11/28閲覧。全アクティブ技のLv別CD・基礎値、2.5秒凍結、移速・攻速低下、S1視界、ULTシールドを記録。7/16調整後のULT CD40/36/32秒を照合。パッシブの中間Hero Lv・実際の総ヒット数は未計測。
