@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-11-29（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-11-30（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,14 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-11-30：東皇太一・漸離の技能・数値照合／Pages実行確認
+- **東皇太一（ID30）**：[英語技能・装備](https://hub-game.com/hok/en/heroes/donghuang-taiyi)・[日本語](https://hub-game.com/hok/ja/heroes/donghuang-taiyi)・[HoKStats](https://hokstats.gg/heroes/donghuang/)を11/30閲覧。最大3オーブ、命中時のHP回復・割合ダメージ、S1命中時CD・MP半減、S2第3弾の1秒スタン、ULT2秒抑圧とダメージ共有を登録。S1/ULTのLv別CD、S1/S2の基礎値を掲載。S2は表示CD6秒のみ、全Lv別CD・第2弾の減速率・共有処理は未確認。Clashは外部分類のみ、Roam専用支援装備は未照合。
+- **漸離（ID47）**：[英語技能・装備](https://hub-game.com/hok/en/heroes/gao-jianli)・[日本語](https://hub-game.com/hok/ja/heroes/gao-jianli)・[HoKStats](https://hokstats.gg/heroes/gao/)を11/30閲覧。強化通常攻撃、S1跳弾、S2追加ダッシュ・回復・軽減、ULT5秒範囲攻撃と敵人数依存の軽減を記録。全アクティブ技Lv別CD・基礎値、S1の2026年5月強化後340＋魔攻47%を照合。パッシブ中間Hero Lv、軽減の重複処理・ボス補正は未実測。
+- **ビルド・動画**：両者の8/28取得Popularセット各2構成とアルカナ・スペルを参照。相性・コンボは定性的考察で対面勝率ではない。[東皇太一／zhoufan-Hok](https://www.youtube.com/watch?v=OKz0ErguaJ4)（2026-03-16）、[漸離／2Familton](https://www.youtube.com/watch?v=fE5JeuH0Sp4)（2025-03-01）の非公式動画を追加。タイトル・説明欄確認のみ、本編・現行一致未照合。公式動画は未登録。
+- **ロスター・統計**：[HoKStats Camp転載](https://hokstats.gg/official-popularity/)で11/27統計・11/28確認・120/120掲載を確認。今回2体の主要レーン統計をこの日付に更新（東皇太一Roam 47.8%／漸離Mid 51.1%、丸め値）。外部全名寄せは11/27の結果を維持し、今回全名再比較は未実施。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的取得で名簿を抽出できず、常設人数・試用区分は未確定。[調整一覧](https://hub-game.com/hok/en/patches)最新掲載11/17に両者なし。11/20テスト更新は本番と区別。
+- **進捗（再取得）**：候補120、ID・英語名重複0、参考レーン120、技能概要38/120（+2）、Lv別数値・CDの一部以上32/120（+2）、個別動画リンク11体（+2）、完全検証0。概要残82、数値一部も未照合88。
+- **保存・公開**：[9aeac34](https://github.com/zmew/kyavet-site/commit/9aeac34ed219238d182d8ae16907ac4711566b59)を保存・再取得し全文一致。変更キャラID30/47のみ、JSON・一意性・数値表列数を確認。CSS不変、JSは制作日表記のみ変更。[11/29最終コミットのPages実行](https://github.com/zmew/kyavet-site/actions/runs/46202565458) はActions APIで成功を確認。[今回の攻略更新Pages実行](https://github.com/zmew/kyavet-site/actions/runs/46325905407) は in_progress/未確定。 独自ドメイン・代替Pages URLはWeb取得エラーかつcurl DNS解決不可。ブラウザ実動作・スマホ実機は未検証。旧MLBB版変更なし。
 
 ## 2026-11-29：墨子・張良の技能・数値照合
 - **墨子（ID86）**：[英語技能](https://hub-game.com/hok/en/heroes/mozi)・[日本語](https://hub-game.com/hok/ja/heroes/mozi)・[HoKStats](https://hokstats.gg/heroes/mozi/)を11/29閲覧。通常攻撃4回目の0.75秒ノックバック、盾最大3段、S2の1秒スタン・4秒領域、ULT最大3.3秒の障壁を登録。S1/ULTのLv別CDと全アクティブ技の資料掲載基礎値を記録。S2は表示CD7秒のみで全Lv値は未確認。2026-01-08のS2消費MP50→40と整合。Camp統計は11/06のMid、Roamは外部掲載。8/28取得のローム参考装備1構成・アルカナ・スペルを登録し、Mid装備の最適性は未照合。
