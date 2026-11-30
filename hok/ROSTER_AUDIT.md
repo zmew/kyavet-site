@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-11-30（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-01（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,15 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-01：貂蝉・甄姫の技能・数値照合／公式操作性改善動画
+- **貂蝉（ID28）**：[英語技能・装備](https://hub-game.com/hok/en/heroes/diaochan)・[日本語名称](https://hub-game.com/hok/ja/heroes/diaochan)・[別資料のパッチ履歴](https://hok-scrim-lab.com/ja/heroes/diaochan)を12/01閲覧。4印で確定ダメージ・回復・減速、S2命中位置依存で最大3秒CD短縮、ULT陣内のS1/S2短縮、全アクティブ技Lv別基礎値・CDを登録。2026-02-05のパッシブ基礎140〜280とS1魔攻倍率55%を照合。パッシブ中間Hero Lv、ULT短縮率・持続、S2の無敵時間は未確認。
+- **甄姫（ID63）**：[英語技能・装備](https://hub-game.com/hok/en/heroes/zhen-ji)・[日本語名称](https://hub-game.com/hok/ja/heroes/zhen-ji)・[別資料のパッチ履歴](https://hok-scrim-lab.com/id/heroes/lady-zhen)を12/01閲覧。印3段の凍結、S1の氷柱・自分を3秒無敵にする効果、S2跳弾5/6/7回、ULT初回90%減速と5秒水域を登録。S1は表示CD8秒のみ、S2/ULTの全Lv CDを掲載。3/26調整後のS2基礎230＋魔攻40%を照合。S1の減速の適用範囲、パッシブ中間値は未検証。
+- **ビルド・レーン・相性**：各2構成、アルカナ・スペルは8/28取得Popularセット。11/27 Camp統計の[HoKStats転載](https://hokstats.gg/official-popularity/)では貂蝉48.6%/0.7%/0.1%、甄姫51.1%/0.8%/0%（勝率/使用率/BAN率、丸め値。レーン限定集計か不明）。Clashの貂蝉は外部掲載候補で適性未検証。対面・コンボは技能に基づく定性評価で個別対面勝率ではない。
+- **動画**：[貂蝉 Hero Basic Tutorial](https://www.youtube.com/watch?v=iEGMUh4m7ss)（Honor of Kings Philippines名義、2024-10-31）と[甄姫・王昭君の操作性改善告知](https://www.youtube.com/watch?v=4KOrHpVIIR8)（Honor of Kings公式、2026-04-27公開・4/29更新予告）を確認・登録。後者は全技解説ではない。いずれもタイトル・説明欄を確認し、映像本編と現行技能の一致は未検証。
+- **ロスター・パッチ**：11/27 Camp転載は120/120掲載。公式[ヒーローポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的取得が5行のみで公式総数・試用区分は未確定。全名寄せは11/27の外部照合を維持（本日独立した全件再名寄せは未実施）。[調整一覧](https://hub-game.com/hok/en/patches)の最新掲載は11/17、両者は対象外。
+- **進捗（GitHub再取得）**：候補120、ID/英語名重複0、参考レーン120、技能概要40/120（+2）、Lv別数値・CDの一部以上34/120（+2）、個別動画リンク13体（+2、公式・非公式・告知を含む）、完全検証0。概要残80、数値一部も未照合86。
+- **保存・公開**：[ecff768](https://github.com/zmew/kyavet-site/commit/ecff768b189cf5f702baf4b9b107a47cd58fdea7)保存後に再取得し全文一致。JSON、一意性、数値表列数を保存前検査。変更キャラID28/63のみ、CSS不変、JSの制作日を更新。コミット差分はhok/index.htmlのみ。前回最終台帳の[Pages実行](https://github.com/zmew/kyavet-site/actions/runs/46325962517)はbuild/deploy/report-build-status全成功をActions jobs APIで再確認。今回コミットのCI statusおよびPR向けworkflow検索は空でデプロイ成否未確認。独自ドメインと代替Pages URLのWeb取得失敗、ブラウザ実動作・スマホ実機未確認。旧MLBB版変更なし。
 
 ## 2026-11-30：東皇太一・漸離の技能・数値照合／Pages実行確認
 - **東皇太一（ID30）**：[英語技能・装備](https://hub-game.com/hok/en/heroes/donghuang-taiyi)・[日本語](https://hub-game.com/hok/ja/heroes/donghuang-taiyi)・[HoKStats](https://hokstats.gg/heroes/donghuang/)を11/30閲覧。最大3オーブ、命中時のHP回復・割合ダメージ、S1命中時CD・MP半減、S2第3弾の1秒スタン、ULT2秒抑圧とダメージ共有を登録。S1/ULTのLv別CD、S1/S2の基礎値を掲載。S2は表示CD6秒のみ、全Lv別CD・第2弾の減速率・共有処理は未確認。Clashは外部分類のみ、Roam専用支援装備は未照合。
