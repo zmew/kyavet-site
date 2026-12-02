@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-02（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-03（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,15 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-03：バタフライ刷新・仁傑の技能照合／未実装候補監視
+- **バタフライ（ID15）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/butterfly)・[日本語](https://hub-game.com/hok/ja/heroes/butterfly)・[Scrim Lab](https://hok-scrim-lab.com/heroes/butterfly)・[Level Infinite公式11/18発表](https://press.levelinfinite.com/en/Honor-of-Kings-Celebrates-The-Grand-Hero-Fiesta-with-the-Unveiling-of-)・[11/20解説](https://www.yoveya.com/blog/en/posts/honor-of-kings-november-17-butterfly-dr-bian-haya-upgrades-2026)を12/03閲覧。個別技能表が11/17未更新のため、変更履歴を優先。S1基礎340＋追加物攻110%・盾525＋追加HP8%、S2基礎250＋追加物攻80%・使用時攻速・次の3AA二連撃、ULT基礎450＋追加物攻150%・即時回復・任意対象AAでS1/S2 CD10%短縮を反映。パッチ明記のLv増分から展開した数値と旧資料CDを区別。旧効果の維持、強化AA倍率、現行CDは実機未照合。
+- **仁傑（ID26）**：[英語](https://hub-game.com/hok/en/heroes/di-renjie)・[日本語](https://hub-game.com/hok/ja/heroes/di-renjie)・[HoKStats](https://hokstats.gg/heroes/di-renjie/)・[公式人物ページ](https://world.honorofkings.com/zlkdatasys/ip/hero/m/pt-br/133.html)を12/03閲覧。通常攻撃5スタック、S1令牌6枚、S2デバフ解除と短時間無敵、ULT物防/魔防50%低下・1秒スタンを掲載。全アクティブ技能の掲載CD/基礎値を登録。ULT倍率の資料内不整合・青令牌全Lv・S2無敵時間は保留、S1追加物攻の日英差を注記。
+- **装備・レーン・相性**：各2構成、アルカナ、スペルは8/28取得の旧Popularセット。刷新後の最適装備は未確定。[11/27 Camp統計転載](https://hokstats.gg/official-popularity/)はバタフライ50.1%/2.2%/2.7%、仁傑51.5%/0.8%/0%（勝率/使用率/BAN率、丸め値、レーン限定集計か不明）。相性は定性候補。有利個別名・対面勝率・他4レーンは未照合。
+- **動画**：[バタフライ／CrisHeroes](https://www.youtube.com/watch?v=JuKA6s3e-sc)（11/18刷新翌日）、[仁傑／ROYA1022](https://www.youtube.com/watch?v=XGH4ZROGzQk)（2025-05-17）を非公式参考動画として登録。タイトル・説明欄のみ確認、公式技能動画・映像と現行の一致未検証。
+- **ロスター**：[HoKStats一覧](https://hokstats.gg/heroes/)とCamp転載は120件。11/27全名寄せ結果を維持（本日独立全件比較なし）。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的5行、[公式Camp](https://camp.honorofkings.com/)も本文取得不可。常設実装数未確定。[11/27外部記事](https://bittopup.com/article/hok-new-heroes-ma-chao-change-catboom-gingie)ではMa Chao、Chang'e、Catboomはテストサーバー、Gingieは予告段階との報告。本番実装確認がないため120件には加えず監視対象とする。[パッチ一覧](https://hub-game.com/hok/en/patches)の最新掲載は11/17。以降の変更がないとは断定しない。
+- **進捗**：候補120、ID・英語名重複0、参考レーン120、技能概要44/120（+2）、Lv別数値・CDの一部以上38/120（+2）、個別動画17体（+2）、完全検証0。概要残76、数値一部も未照合82。
+- **保存・公開**：[32884d1](https://github.com/zmew/kyavet-site/commit/32884d10ca01eb4bae44e625a5e5e2c23c3ab7b3) 保存後に再取得して全文一致。ID15/26のみデータ変更、JSON解析・一意性・全数値表の列数・CSS不変・JS制作日以外不変を検査。[前回台帳のPages](https://github.com/zmew/kyavet-site/actions/runs/46773213929)成功、[今回攻略のPages](https://github.com/zmew/kyavet-site/actions/runs/46992064501)照合時進行中。独自ドメインのWeb取得失敗。JS実行・スマホ実機操作は未確認。MLBB版変更なし。
 
 ## 2026-12-02：干将・莫耶／女媧の4アクティブ技能照合
 - **干将・莫耶（ID46）**：[英語技能・装備](https://hub-game.com/hok/en/heroes/ganjiang-moye)・[日本語技能](https://hub-game.com/hok/ja/heroes/ganjiang-moye)・[Scrim Lab調整履歴](https://hok-scrim-lab.com/heroes/gan-mo)を12/02閲覧。パッシブと4アクティブ、S1のCD・魔防低下、S2/S3の共有ストック補充と基礎値、ULTのCDを登録。3/11の飛剣基礎325＋魔攻45%・剣気75＋魔攻12%を照合。S1のヒット数の日英記述差、パッシブのHero Lv15剣気285とスキルLv6の150の関係は未確定。合算・補間せず記載した。
