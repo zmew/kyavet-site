@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-03（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-04（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,19 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-04：12/03本番パッチ8体の反映・孫悟空／エリンの詳細攻略追加
+
+- [公式ニュース一覧](https://www.honorofkings.com/global-en/news-list.html)は12/02公開・12/03全サーバー更新を掲載。[公式告知](https://www.honorofkings.com/news-detail.html?content_id=d073ef8aaad80a4bd5aaf75a394f99d99f57&father_content_id=d073ef8aaad80a4bd5aaf75a394f99d99f57)の本文は動的のため、[日本語転載](https://wiki.bittopup.com/ja/hok/news/3dd82764a6445a4e89a9f1fad954cd0e5a44)・[英語転載](https://wiki.bittopup.com/hok/news/d073ef8aaad80a4bd5aaf75a394f99d99f57)・[HoKStats調整履歴](https://hokstats.gg/patch-notes/)を12/04照合。8体の対象は既存エントリにすべて存在。
+- **孫悟空（ID104）**：[HoK Hub](https://hub-game.com/hok/en/heroes/wukong)の旧技能表・装備と12/03告知を区別。S2分身の基礎320〜640＋追加物攻100%、対ボス25〜50%増加、対象外ボスを除くミニオン・モンスター残HP15%未満斬殺、ULT刻印240/360/480＋追加物攻65%、筋斗雲帰還を記載。旧加速・旧対モンスター確定ダメージは現行として掲載しない。旧CD・会心条件・実機は未確認。
+- **エリン（ID35）**：[HoK Hub](https://hub-game.com/hok/en/heroes/erin)の旧技能・装備と12/03告知を照合。強化AA倍率124%物攻、魔攻100ごとの加速25〜50・最大675、ULT基礎76〜152・物攻38.5%・魔攻28%、ULT中S1可を掲載。ULT中間値は未確認、発射間隔の増減は日英表現差により保留。
+- **ミーユエ（ID83）**：11/26の旧攻略を刷新。S2追加リンク2/3/4体、回復・ダメージ基礎35〜70、リンク終了後CD6.5〜5秒、召喚物の対非ヒーロー100%増加、ULT CD25/22.5/20秒。旧吸収・旧対モンスター半減・吸収依存の有利候補を撤去し、旧仕様の残存は未確認とした。
+- **その他5体**：鬼谷子S2、タイガー（Pei）パッシブ/S1/S2、溟月（Haya）S1/S2、アタS1、李白S2の調整値を個別折りたたみメモに掲載。鬼谷子の旧技能概要にも追記。残り4体は全技能未照合であり、概要数・Lv別表数に加えない。鬼谷子も表未整備。
+- **装備・統計**：孫悟空・エリンは8/28のゲーム内Popular参考構成各2件、英語装備・アルカナ表記で登録。11/27 Camp統計転載は孫悟空48.2/1.2/0.6%、エリン50.3/1.5/0.1%、ミーユエ49.4/0.7/1.0%（勝率/使用率/BAN率）。すべて12/03調整前、レーン別限定集計か不明。相性は定性候補。刷新後の公式動画の個別URL・本編一致は未確認、追加なし。
+- **ロスター**：[HoKStats一覧](https://hokstats.gg/heroes/)と[Camp統計転載](https://hokstats.gg/official-popularity/)で120候補を維持。今回は独立の全名寄せは行っていない。公式常設実装総数・試用枠・新ヒーロー本番実装状況は未確定。
+- **進捗**：候補120、ID・英語名重複0、参考レーン120、全技能概要46/120（+2）、Lv別数値表40/120（+2）、動画17体（増減なし）、12/03パッチメモ8体、完全検証0。概要残74、数値表残80。
+- **保存**：[f119ac5](https://github.com/zmew/kyavet-site/commit/f119ac592fcb1cc1d4e9704b523c687b192a172c)に8体のデータと調整メモ表示を保存し、コミット指定で再取得して全文一致、JSON解析、一意性、数値表の全列数、CSS不変を確認。実行時JS・実機表示未検証。独自ドメイン・GitHub Pages代替URLはWeb取得失敗。MLBB版は変更なし。
+- **Pages**：取得時点のActions一覧：f119ac5 in_progress/未確定（https://github.com/zmew/kyavet-site/actions/runs/47230856916）、a79474b completed/success（https://github.com/zmew/kyavet-site/actions/runs/46992163504）、32884d1 completed/cancelled（https://github.com/zmew/kyavet-site/actions/runs/46992064501）、4769e75 completed/success（https://github.com/zmew/kyavet-site/actions/runs/46773213929）、ae48e9e completed/cancelled（https://github.com/zmew/kyavet-site/actions/runs/46773123855）、1512ca3 completed/success（https://github.com/zmew/kyavet-site/actions/runs/46540849031）、ecff768 completed/success（https://github.com/zmew/kyavet-site/actions/runs/46540745652）、42f4b90 completed/success（https://github.com/zmew/kyavet-site/actions/runs/46325962517）。公開URLの到達とは区別する。
 
 ## 2026-12-03：バタフライ刷新・仁傑の技能照合／未実装候補監視
 - **バタフライ（ID15）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/butterfly)・[日本語](https://hub-game.com/hok/ja/heroes/butterfly)・[Scrim Lab](https://hok-scrim-lab.com/heroes/butterfly)・[Level Infinite公式11/18発表](https://press.levelinfinite.com/en/Honor-of-Kings-Celebrates-The-Grand-Hero-Fiesta-with-the-Unveiling-of-)・[11/20解説](https://www.yoveya.com/blog/en/posts/honor-of-kings-november-17-butterfly-dr-bian-haya-upgrades-2026)を12/03閲覧。個別技能表が11/17未更新のため、変更履歴を優先。S1基礎340＋追加物攻110%・盾525＋追加HP8%、S2基礎250＋追加物攻80%・使用時攻速・次の3AA二連撃、ULT基礎450＋追加物攻150%・即時回復・任意対象AAでS1/S2 CD10%短縮を反映。パッチ明記のLv増分から展開した数値と旧資料CDを区別。旧効果の維持、強化AA倍率、現行CDは実機未照合。
