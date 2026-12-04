@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-04（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-05（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,17 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-05：アタ・タイガーの先行更新記録／溟月・李白の追加、12/03対象8体の技能概要整備
+
+- **先行コミット**：[30161b5](https://github.com/zmew/kyavet-site/commit/30161b5dc2db677537e1ec991d7e30d5b0c70723) は実行開始時に既に保存済み。アタ（ID10）・タイガー（Pei、ID92）の全4/8技能概要、部分数値、旧参考装備、参考非公式動画各1本を登録していることを実ファイルで確認。アタS1基礎435〜870・追加HP12%、タイガー人型S1 CD7.5〜6秒・両形態S2消費45など12/03調整を反映。詳細は[アタの資料](https://hub-game.com/hok/en/heroes/ata)・[タイガーの資料](https://hub-game.com/hok/en/heroes/pei)を個別ページに保持。本回でこれら2体を書き直してはいない。
+- **溟月（Haya、ID54）**：[HoK Hub](https://hub-game.com/hok/en/heroes/ming-yue)・[HoKStats](https://hokstats.gg/heroes/haya/)の技能・パッチを12/05照合。11/17のS1累積減速、幻境反射（敵への33%ダメージ・自分への回復）、ULT軽減30/45/60%・盾470/705/940＋追加HP7%・CD進行加速60%を反映。12/03のS1基礎350〜700＋魔攻70%、印確定100〜200＋魔攻18%、S2主弾120〜240＋魔攻24%・副弾55〜110＋魔攻11%を採用。CD進行加速をCD短縮率と同一視しない。旧技能表の未変更項目は旧資料と明示し、S1/S2全Lv別CD・実機は保留。
+- **李白（Li Bai、ID66）**：[HoK Hub](https://hub-game.com/hok/en/heroes/li-bai)・[Scrim Lab](https://hok-scrim-lab.com/ja/heroes/li-bai)・[公式人物ページ](https://world.honorofkings.com/zlkdatasys/ip/hero/en/131.html)を12/05照合。剣気4スタックでULT解禁、S1二段突進・三段目帰還、S2/ULT対象指定不可、7/30の剣陣内通常攻撃回避を記載。12/03のS2基礎185〜370＋追加物攻60%、剣陣300〜600＋追加物攻100%を反映。旧CD、ULT全Lv別CD、現行実機は未確認。対面候補は定性資料のみ。
+- **動画・装備・統計**：[溟月公式Basic Tutorial](https://www.youtube.com/watch?v=mW9i1iYWJr4)（2026-01-18）と[李白公式Advanced Tutorial](https://www.youtube.com/watch?v=D4fSqZ9sxaE)（2024-08-17）の認証チャンネル・公開日を確認し登録。いずれも旧版で、映像本編の現行仕様照合は未完了。装備は各2構成、アルカナ・スペルは8/28 Popular資料。HoK Camp転載の11/27統計は溟月43.84/0.77/2.4%、李白53.05/0.62/0.18%（勝率/使用率/BAN率）。12/03調整前で、対面勝率ではない。
+- **パッチ・ロスター**：[12/03告知転載](https://wiki.bittopup.com/hok/news/d073ef8aaad80a4bd5aaf75a394f99d99f57)（12/02公開）、[HoKStats履歴](https://hokstats.gg/patch-notes/)を12/05確認。12/03対象8体すべてに技能概要が存在することを確認（全項目完了ではない）。[HoK Hub英語120件](https://hub-game.com/hok/en/heroes)の掲載名を抜き出して再比較し、Flowborn括弧前の空白を正規化して欠落・余剰0件。ID・英語名重複0件。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)の静的内容から公式常設人数は確定できず、試用枠・未実装監視は継続。
+- **実ファイル再集計**：120候補、参考レーン120、技能概要50/120、部分以上のLv別数値44/120、動画21/120、完全検証0。前回12/04台帳（46/40/17）からそれぞれ+4、うち先行コミット2体と今回2体。概要残70、数値表残76。
+- **保存・検査**：[86d7e5e](https://github.com/zmew/kyavet-site/commit/86d7e5e558c649df4214ee6a9051d7bc0e344726)をコミット指定で再取得し全文一致。JSON解析、120件、ID/英語名一意性、全数値表列数、変更対象2体のみ、CSS不変を確認。既存折りたたみのJS構造は変更なし、ブラウザ実行は未確認。MLBBファイルへの変更なし。
+- **公開状況**：前回最終台帳[acfa658のPages](https://github.com/zmew/kyavet-site/actions/runs/47230955783)と先行[30161b5のPages](https://github.com/zmew/kyavet-site/actions/runs/47446612132)は成功。今回[86d7e5eのPages](https://github.com/zmew/kyavet-site/actions/runs/47447304541)は台帳記載時点で進行中。独自ドメイン・代替URLのWeb取得は失敗し、実際の配信・スマホ実機確認は未完了。
 
 ## 2026-12-04：12/03本番パッチ8体の反映・孫悟空／エリンの詳細攻略追加
 
