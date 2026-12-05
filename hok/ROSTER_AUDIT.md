@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-05（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-06（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,16 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-06：呂布・伽羅の攻略追加と全120件の表示テンプレート実行検査
+
+- **呂布（Lu Bu、ID74）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/lu-bu)、[日本語](https://hub-game.com/hok/ja/heroes/lu-bu)、[Scrim Lab](https://hok-scrim-lab.com/ja/heroes/lu-bu)を12/06照合。パッシブ・全3技能、S1基礎600〜1200＋追加物攻200%、非強化時物理貫通35%（7/2調整）、S2最大3重シールドと回復、ULT打ち上げ・領域防御を登録。S1/ULTの全Lv別CD、パッシブ中間Hero Lvは未照合。公式人物ページは名称補助のみ。非公式[対面解説動画](https://www.youtube.com/watch?v=JdEjwFYozB4)（2025-01-14）を旧版と明記。
+- **伽羅（Garo、ID49）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/garo)、[日本語](https://hub-game.com/hok/ja/heroes/garo)、[Scrim Lab](https://hok-scrim-lab.com/ja/heroes/garo)を12/06照合。盾に対する追加ダメージ50%、S1射程+125・射撃間隔+25%・MP50/攻撃、S2の沈黙0.5秒と爆発、ULTの会心率・移速・会心減速を登録。2025-12-16調整後のS1基礎32〜64＋追加物攻7%、S2初撃300〜600＋60%・爆発600〜1200＋120%を反映。S1全Lv別CDとMP回復の厳密な計算、ULT消滅後のバフ時間は未確認。[公式Advanced Tutorial](https://www.youtube.com/watch?v=HUL9AhY4Wsc)（認証チャンネル、2024-09-12）を登録したが本編と現行仕様との照合は未完了。
+- **装備・相性**：各2参考ビルド・アルカナ・フラッシュを登録（Popular 2026-08-28時点であり最新最適性未保証）。11/27 Camp転載の勝率/使用率/BAN率は呂布48.57/1.03/0.25%、伽羅52.98/1.29/0.29%。対面別勝率ではなく、個別相性は定性候補。主要レーン以外は未検証。動画は公開日・チャンネル・説明欄を確認、本編未照合。
+- **ロスター**：[HoK Hub一覧](https://hub-game.com/hok/en/heroes)から12/06に120名称を再取得し、Flowborn括弧前空白を正規化して実データと比較：欠落0・余剰0・ID/英語名重複0。[METAMMO](https://metammo.com/honor-of-kings-guide/heroes)は113人＋AoV試用3人と記載。113+3+Flowbornの形態差4=120という数え方は整合するが、常設・試用枠の実機確認とは別。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的5行のみで公式総数未確定。12/03の[告知転載](https://wiki.bittopup.com/hok/news/d073ef8aaad80a4bd5aaf75a394f99d99f57)と[調整履歴](https://hokstats.gg/patch-notes/)を再確認。今回2体は12/03対象外。
+- **進捗（実データ）**：候補120、参考レーン120、スキル概要52（+2）、部分以上のLv別表46（+2）、個別動画23（+2）、完全検証0。概要残68、数値表残74。件数は登録・部分照合の有無であり全技能完了ではない。
+- **保存・テスト**：[4bacb81](https://github.com/zmew/kyavet-site/commit/4bacb8156eb9db87b904b31c9ec20166d401d243)をコミット指定で再取得し全文一致。変更データは2体のみ、全数値表列数・JSON解析・一意性正常、CSS不変。初めて簡易DOMスタブで実際のJavaScriptを実行し、トップ画面の120件/52件表示、伽羅の検索結果1件、全120件の詳細HTML生成、追加2体の数値表・動画・未検証表示を確認。実ブラウザのレイアウト・ネイティブ折りたたみ操作・スマホ実機とは区別する。旧MLBB版変更なし。
+- **公開**：前回最終台帳の[Pages run](https://github.com/zmew/kyavet-site/actions/runs/47447396175)のbuild/deploy/report-build-statusは全成功。今回攻略[Pages run](https://github.com/zmew/kyavet-site/actions/runs/47584864596)は照合時点で進行中。独自ドメインとPages代替URLへの直接curlは双方DNS解決失敗、Web取得も失敗。公開ページ動作は未確認。
 
 ## 2026-12-05：アタ・タイガーの先行更新記録／溟月・李白の追加、12/03対象8体の技能概要整備
 
