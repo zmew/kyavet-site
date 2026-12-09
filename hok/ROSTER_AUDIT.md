@@ -1,12 +1,12 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-09（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-10（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
 - 収録: **120件の候補エントリ**。英語名の完全一致重複: 0件。
 - 「Flowborn」は Assassin / Mage / Marksman / Roamer / Tank の5種類を別エントリとして扱っている。**120件 = 固有キャラクター120人ではない**。この5件を1人として数える場合は116人相当（ただし個々のモード実装と地域差は別途検証）。
-- 外部DB [Honor of Kings Hub](https://hub-game.com/hok/en/heroes) は2026-11-06時点のゲーム内Camp統計を出典とし、120件相当の名簿を掲示。
+- 外部DB [Honor of Kings Hub](https://hub-game.com/hok/en/heroes) は2026-12-04時点のゲーム内Camp統計を出典とし、120件相当の名簿を掲示。
 - 別の非公式資料 [METAMMO](https://metammo.com/honor-of-kings-guide/heroes) は2026-11-01時点で**113人**と記載。試用中のArena of Valor勢やFlowbornの数え方が異なる可能性があり、現段階では差異が未解消。
 - [Level Infinite公式プレス（2026-06-17）](https://press.levelinfinite.com/en/HONOR-OF-KINGS-ROLLING-OUT-THE-MOST-COMPREHENSIVE-UPDATE-OF-2026-HOK-P) はDevaraおよびAoV出身3ヒーロー追加を告知。**期間限定試用か常時選択可能か**はヒーローごとに継続確認する。
 - [公式ヒーローポータル](https://world.honorofkings.com/ipworld/en/m/champion.html) は動的表示で、取得できる静的テキストから総数を確定できない。**国際版公式総数は未検証**。120を公式の確定総数と表示しない。
@@ -18,6 +18,16 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-10：ドリア・少司縁の攻略追加／技能リセットとゴールド管理
+
+- **ドリア（Dolia、ID29）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/doria)・[日本語](https://hub-game.com/hok/ja/heroes/doria)・[Scrim Lab](https://hok-scrim-lab.com/ja/heroes/dolia)を12/10閲覧。パッシブと全3技能、S1 CD12〜10秒・第1〜3波各135〜270・第4波270〜540（8/27強化後）、S2 CD12.5〜10秒・回復320〜640を登録。ULTは味方の残りCDが最長の技能をリセットする。表示CD0秒と実際のCD（基礎10/9/8秒＋対象技能に依存）を区別。補正の全段階・パッシブ中間Hero Lvは未確認。[公式解説](https://www.youtube.com/watch?v=3SjqWGhJcTQ)（2024-07-16公開）を登録。
+- **少司縁（Dyadia、ID34）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/shao-siyuan)・[日本語](https://hub-game.com/hok/ja/heroes/shao-siyuan)・[Scrim Lab](https://hok-scrim-lab.com/ja/heroes/dyadia)を12/10閲覧。パッシブ準備7.5〜6秒、S1/S2 CD12.5〜10秒、S2再発動の0.75秒スネア、ULT CD45/40/35秒・付与済みの敵への1秒スネア、ゴールドによる基礎回復・ダメージ増加を登録。Scrim Labのパッシブ表示1秒と準備時間は区別し、再発動時のCD処理・中間Hero Lvは実機未確認。[公式解説](https://www.youtube.com/watch?v=WlwNGuk9n1s)（2024-09-23公開）を登録。
+- **統計・装備**：Campの12/04外部転載（ドリア47.12%/1.86%/0.77%、少司縁49.67%/1.11%/1.39%、順に勝率/使用率/BAN率）。参考ビルド各2構成・アルカナ・スペルは8/28取得。現環境での最適性は未検証。相性は技能ベースの定性評価、他4レーンは未検証。動画は認証チャンネル・公開日・説明確認のみ、本編現行照合未実施。
+- **ロスター**：[HoK Hub英語一覧](https://hub-game.com/hok/en/heroes)の12/10閲覧120名称と実データを比較、欠落・余剰・ID/英語名重複0。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的5行のみで常設総数未確定。[HoKStats調整履歴](https://hokstats.gg/patch-notes/)の最新掲載12/03、今回2体は対象外。
+- **進捗**：候補120、参考レーン120、技能概要60（+2）、部分以上の数値表54（+2）、個別動画30（+2）、完全検証0。概要残60、数値表残66。
+- **保存・検査**：[6586cf2](https://github.com/zmew/kyavet-site/commit/6586cf234654b78ae84685d5003ec180c32d743e)指定で再取得しblob SHA一致。前回最終コミットとの比較で変更は2体のみ、JSON解析・全数値表列数・ID/名称一意性正常、JSON以外のHTML/CSS/JS完全一致。実ブラウザ・JS実行検査は未実施。MLBB変更なし。
+- **公開**：[前回最終台帳](https://github.com/zmew/kyavet-site/actions/runs/48186196834)は成功、[今回攻略](https://github.com/zmew/kyavet-site/actions/runs/48429873807)は照合時進行中。独自ドメイン直接取得失敗、公開画面・スマホ実機未確認。
 
 ## 2026-12-09：明世隠・孫臏の攻略追加／統計取得日の差を明記
 
