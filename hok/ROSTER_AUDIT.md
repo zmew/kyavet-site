@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-10（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-11（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,16 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-11：啓・瑶の攻略追加／トップの資料日更新
+
+- **啓（Sakeer、ID93）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/sakeer)・[日本語](https://hub-game.com/hok/ja/heroes/sakeer)・[Scrim Lab](https://hok-scrim-lab.com/heroes/sakeer)を12/11閲覧。蛍火の回復基礎50〜100（2026-08-13調整後、Hero Lv端点）、S1 CD10〜8秒・打ち上げ1秒、S2補充12〜9.5秒・最大3チャージ、ULT CD25/22.5/20秒・特殊茂み9/12/15秒を登録。発動間隔表示0.2秒と補充を区別。公式[Basic](https://www.youtube.com/watch?v=iyHIorEyRlw)（2025-02-06）・[Advanced](https://www.youtube.com/watch?v=nH3ZKu9Lcu0)（2025-02-10）を確認し、後者の説明欄にあるS2中S1の操作を掲載。蛍火の中間Hero Lv、自己回復間隔、映像本編の現行仕様は未検証。
+- **瑶（Yaria、ID112）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/yaria)・[日本語](https://hub-game.com/hok/ja/heroes/yaria)・[Scrim Lab](https://hok-scrim-lab.com/heroes/yaria)・[Liquipedia](https://liquipedia.net/honorofkings/Yaria)を12/11閲覧。鹿形態・味方付着を通常技能と区別。パッシブCD60〜48秒、S1 CD10〜8秒、S2 CD12〜10秒、ULT基礎盾1000/1500/2000＋魔攻60%＋対象追加HP8%を登録（2024-12-12変更後）。自発離脱でULT CD50%短縮。ULTの表示CD15秒のみ確認、全Lv別CDと鹿の中間Hero Lvは未確認。[公式Moment of Glory](https://www.youtube.com/watch?v=f9byEmVhlKc)（2024-10-05）を人物／技能紹介として登録し、全技能解説とは区別。
+- **統計・装備**：Camp 12/04外部転載の勝率/使用率/BAN率は啓52.85/0.41/0.02%、瑶49.33/1.11/1.58%。各2構成・アルカナ・スペルは8/28 Popularタブ取得分であり現環境の最適性未検証。相性は技能に基づく定性評価、Roam以外の4レーンと対面勝率は未検証。
+- **ロスター**：[HoK Hub英語一覧](https://hub-game.com/hok/en/heroes)の12/11閲覧120名称をFlowbornの括弧前空白正規化のうえ実データと全件比較、欠落/余剰/ID・英語名重複0。[Scrim Lab](https://hok-scrim-lab.com/heroes)も12/10同期の120件。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的5行のみで公式常設総数未確定。[HoKStats調整履歴](https://hokstats.gg/patch-notes/)最新掲載12/03、今回2体は対象外。
+- **進捗**：候補120、参考レーン120、技能概要62（+2）、部分以上の数値表56（+2）、個別動画登録キャラ32（+2）、完全検証0。概要残58、数値表残64。
+- **保存・検査**：[a69bd3b](https://github.com/zmew/kyavet-site/commit/a69bd3b10e97be9f73b2ccb2ff4ff86ba059f821)指定再取得で全文一致。JSON解析、全数値表の列数、ID/名称一意性正常。変更は既存2件のデータとトップ制作日・ロスター再照合日・統計取得日の文言のみ。CSS・折りたたみ処理は変更なし。前回最終コミットからの差分はhok/index.htmlのみ。実ブラウザ・JS実行検査は未実施。MLBB変更なし。
+- **公開**：[前回最終台帳のPages](https://github.com/zmew/kyavet-site/actions/runs/48429991823)のbuild/report/deploy全成功を確認。今回攻略のPages [run 48674179924](https://github.com/zmew/kyavet-site/actions/runs/48674179924) は照合時 in_progress。独自ドメインと代替GitHub Pages URLの直接Web取得は失敗。公開画面・スマホ実機未確認。
 
 ## 2026-12-10：ドリア・少司縁の攻略追加／技能リセットとゴールド管理
 
