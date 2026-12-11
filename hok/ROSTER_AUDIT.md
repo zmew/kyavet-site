@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-11（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-12（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,16 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-12：公孫離・虞美人の攻略追加／反撃と回避の比較
+
+- **公孫離（Arli、ID8）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/gongsun-li)・[日本語](https://hub-game.com/hok/ja/heroes/gongsun-li)・[HoKStats](https://hokstats.gg/heroes/arli/)を12/12閲覧。パッシブの基礎230〜460＋追加物攻55%（11/05強化後）、4秒の傘再発動、S1 CD7.5〜6秒、S2 CD11〜10秒・1回基礎300〜600、ULT CD25/20/15秒・基礎400/600/800を登録。飛翔物の個別撃墜可否・中間Hero Lv・再発動CD処理は未確認。[非公式解説](https://www.youtube.com/watch?v=zBNrYkqnIyE)（2023-12-14）を旧版参考として登録。公式技能解説は未確認。
+- **虞美人（Consort Yu、ID21）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/consort-yu)・[日本語](https://hub-game.com/hok/ja/heroes/consort-yu)・[Scrim Lab](https://hok-scrim-lab.com/heroes/consort-yu)・[HoKStats](https://hokstats.gg/heroes/consort-yu/)を12/12閲覧。パッシブ90〜180＋物攻12%（2026-01-22調整後）、S1 CD6.5〜5秒、S2 CD12.5〜10秒・物理攻撃無効2秒、ULT CD25/22.5/20秒・矢の段階減衰を登録。ULT着地後攻撃速度は資料本文20%と表12.5/15/17.5%が不一致のため保留。S2の発動時・習得時の攻撃速度増加の区別も実機未確認。[公式人物紹介](https://www.youtube.com/watch?v=qckfA4TNbl0)（2022-09-16）と[非公式実戦](https://www.youtube.com/watch?v=qnEdmAZ4xAY)（2026-06-07）を区別して登録。
+- **統計・装備**：Camp 12/04外部転載の勝率/使用率/BAN率は公孫離46.93/0.68/0.15%、虞美人50.72/1.51/0.21%。参考装備・アルカナ・スペルは8/28取得分。相性とコンボは定性評価、Farm以外の適性と対面勝率は未検証。
+- **ロスター**：[HoK Hub英語一覧](https://hub-game.com/hok/en/heroes)（12/12閲覧）120名称を実データと全件比較、Flowborn括弧前空白を正規化して欠落・余剰0。ID・英語名重複0。[HoKStats一覧](https://hokstats.gg/heroes/)も120件。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)の静的表示からは全名簿取得不可。常設公式総数は未確定。確認できた最新の[国際版調整](https://hub-game.com/hok/en/patches)は12/03、今回2体は対象外。
+- **進捗**：候補120、参考レーン120、技能概要64（+2）、部分以上の数値表58（+2）、個別動画登録キャラ34（+2）、完全検証0。概要残56、数値表残62。
+- **保存・検査**：[64f4f26](https://github.com/zmew/kyavet-site/commit/64f4f2661825a540f7d9484ff17e49e0b9821b59)指定再取得で全文一致。JSON解析、ID・名称一意性、全数値表の列数正常。変更は対象2件とトップの日付のみ。CSS・折りたたみ処理維持。実ブラウザ・スマホ操作未確認。MLBB変更なし。
+- **公開**：独自ドメインの直接Web取得失敗。前回最終デプロイ照会：completed／success。今回の攻略コミットのActionsは照会時点で取得できず。公開画面の確認は未完了。
 
 ## 2026-12-11：啓・瑶の攻略追加／トップの資料日更新
 
