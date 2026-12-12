@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-12（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-13（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,16 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-13：アレン・白起の攻略追加／公式動画の対象確認
+
+- **アレン（Allain、ID3）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/allain)・[日本語](https://hub-game.com/hok/ja/heroes/allain)・[Scrim Lab](https://hok-scrim-lab.com/ja/heroes/allain)・[HoKStats](https://hokstats.gg/heroes/allain/)を12/13閲覧。全4技能、S1 CD5〜4秒、4/29調整後の基礎110〜220＋物攻38%、S2の表示2秒／補充10秒・2チャージ、ULT CD45/40/35秒・シールド450/675/900を登録。3刻印時のCC無効・混合/確定ダメージを区別。パッシブ中間Hero Lv、S2全Lv別CD、連撃合計・実機は未確認。[公式プロ解説](https://www.youtube.com/watch?v=uwjfSylRAoc)（2025-09-08）を登録。別のLATAM動画は題名Allain・説明欄Umbrosaと不一致のため登録しない。
+- **白起（Bai Qi、ID13）**：[HoK Hub英語](https://hub-game.com/hok/en/heroes/bai-qi)・[日本語](https://hub-game.com/hok/ja/heroes/bai-qi)・[Scrim Lab](https://hok-scrim-lab.com/heroes/bai-qi)を12/13閲覧。[2/05公式更新告知の転載](https://wiki.bittopup.com/hok/news/18e6c780af0a4a44daaa48ea767fdac1faef)と照合し、S1の基礎ダメージ180〜400・基礎回復90〜180（明示された増分で算出）を登録。S2 CD12〜9秒、ULT CD40/35/30秒・挑発基礎1/1.2/1.5秒、追加HP1000あたり0.2秒、上限2.5秒。S1の全Lv別CD、回復補正順は未確認。[公式基礎](https://www.youtube.com/watch?v=WOpOLJ82ZHU)（2025-04-28）・[公式応用](https://www.youtube.com/watch?v=LaxIMAWfOhA)（2025-05-07）を登録。応用動画の説明欄からULTとS1チャージの同時操作を確認、現行実機未確認。
+- **統計・装備**：Camp 12/04外部転載の勝率/出現率/BAN率はアレン50.00/0.42/0.03%、白起52.25/0.38/0.04%。各2構成、アルカナ、スペルは8/28 Popular取得分であり最新最適性を保証しない。Clash以外の適性、有利対面・対面勝率は未照合。動画本編と現行仕様の一致も未確認。
+- **ロスター**：[HoKStats一覧](https://hokstats.gg/heroes/)の12/13閲覧120名称を実データと全件比較（空白・大小文字正規化）し、欠落・余剰0。ID・英語名重複0。[HoK Hub一覧](https://hub-game.com/hok/ja/heroes)も120件。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的5行で全名簿取得不可。公式常設人数・試用の現状は未確定。[最新掲載パッチ](https://hub-game.com/hok/en/patches)は12/03で今回の2体は対象外。
+- **進捗**：候補120、参考レーン120、技能概要66（+2）、部分以上の数値表60（+2）、個別動画登録キャラ36（+2）、完全検証0。概要残54、数値表残60。
+- **保存・検査**：[6a72b9e](https://github.com/zmew/kyavet-site/commit/6a72b9ef4a9f51bbce33aa03223d966fa29cc319)の指定再取得で返却blob SHA一致。JSON解析、数値表の列整合性、ID・名称一意性正常。旧コミットとの比較でキャラ変更は2件のみ、トップの日付以外のHTML/CSS/JS一致。変更ファイルはhok/index.htmlのみ。実ブラウザ・スマホ操作は未確認。MLBB変更なし。
+- **公開**：独自ドメインへの直接Web取得失敗。前回最終コミットと今回攻略コミットのpushイベントのActions照会は空配列。デプロイ成功を確認できていない。
 
 ## 2026-12-12：公孫離・虞美人の攻略追加／反撃と回避の比較
 
