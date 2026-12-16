@@ -1,6 +1,6 @@
 # HoK 国際版ロスター・検証台帳
 
-最終照合日: 2026-12-16（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
+最終照合日: 2026-12-17（日本時間）／対象: `hok/index.html`。これは **完成報告ではない**。
 
 ## ロスターの扱い
 
@@ -18,6 +18,16 @@
 3. 「技レベル別数値を資料照合」= 一つ以上の資料からCD・倍率・レベル別数値を転記し、出典・観測日を登録。実機を確認しない限り「公式実機検証済み」とは呼ばない。
 4. 「完全検証」= 最新国際版パッチで全スキル・数値・5レーン適性・ビルド・アルカナ・スペル・相性・具体的な対策・動画URLが確認され、公開ページでも動作確認済み。動画は確認済み実URLのみ登録。
 5. 信頼できる資料がない場合は必ず「未検証」。推測で数値や勝率を書かない。
+
+## 2026-12-17：関羽・花木蘭の攻略追加／12月11日Camp転載確認
+
+- **関羽（Guan Yu、ID51）**：[HoK Hub](https://hub-game.com/hok/en/heroes/guan-yu)・[Scrim Lab英語](https://hok-scrim-lab.com/heroes/guan-yu)・[日本語](https://hok-scrim-lab.com/ja/heroes/guan-yu)を12/17閲覧。通常・突撃形態の全技能、S1 CD6.5〜5秒・通常基礎500〜1900、ULT CD60/50/40秒と突撃距離75%短縮、1/22調整を記録。S1突撃押し出し基礎はHubおよびScrim Lab日本語360、英語履歴380の差があり、Hub表を暫定と明記。S2全Lv別CD、パッシブ中間Lv・会心適用範囲は未確認。[非公式旧版動画](https://www.youtube.com/watch?v=Os9rk-WXP-M)（2025-08-07）を登録。
+- **花木蘭（Mulan、ID87）**：[HoK Hub](https://hub-game.com/hok/en/heroes/mulan)・[9/10調整](https://hub-game.com/hok/en/patches/2026-09-10)・[Scrim Lab](https://hok-scrim-lab.com/heroes/mulan)・[HoKStats](https://hokstats.gg/heroes/mulan/)を12/17閲覧。軽剣・重剣の全技能概要を分け、5刻印での回復80〜160＋追加HP1%、非ヒーロー起爆のダメージ・回復半減、両形態S1 CD7.5〜6秒、重剣技能中45%軽減とCC無効を記録。重剣S1/S2の基礎値は2024-08-08/2025-08-14調整の明示増分から算出。重剣→軽剣ULTの係数・攻速・持続、S2/ULTの全Lv別CDと中間Hero Lvは未確認。[非公式動画](https://www.youtube.com/watch?v=37Uxq5x3wQQ)（2026-06-03）は中国版由来の可能性があり現行国際版の解説として保証しない。両者の公式個別動画は未確認。
+- **統計・装備**：[HoKStatsのCamp転載](https://hokstats.gg/official-popularity/)が12/11取得・120件に更新（12/12確認表記）。関羽47.3/0.4/0.2%、花木蘭50.9/0.4/0.0%（勝率/使用率/BAN率、丸め表示）。HoK Hubは12/04のまま。各2構成の装備・アルカナ・スペルは8/28参考、現在の最適性は未検証。その他の118件の旧統計は未更新。Clash以外の4レーン・対面別勝率・動画本編未検証。
+- **ロスター**：[HoK Hub一覧](https://hub-game.com/hok/en/heroes)の120名称を実データと空白・大小文字正規化比較、欠落・余剰・ID/名称重複0。[公式ポータル](https://world.honorofkings.com/ipworld/en/m/champion.html)は静的5行、[公式Camp](https://camp.honorofkings.com/h5/hero-hot-list/index.html?lang_type=en)も静的本文を取得できず、常設実装総数・試用区分は未確定。[公式ニュース](https://www.honorofkings.com/global-en/news-list.html?sid=0)は12/04テストサーバーと12/03本番の告知を掲載、[HoKStats調整](https://hokstats.gg/patch-notes/)最新掲載12/03。
+- **進捗**：候補120、参考レーン120、技能概要74（+2）、部分以上の数値表68（+2）、個別動画リンク登録キャラ44（+2、公式・非公式混在）、完全検証0。概要残46、数値表残52。
+- **保存・検査**：[3729493](https://github.com/zmew/kyavet-site/commit/372949372fb9f513efda3833970df46e6e146fdb)の指定再取得でblob SHA 3cf70a23b91536c1431ab42a91c10c01bfc4749d 一致。JSON解析・全数値表列整合・ID/名称一意性正常。前回版と比較して変更キャラ2件、日付以外のHTML/CSS/JS同一。変更ファイルhok/index.htmlのみ。実ブラウザ・スマホ操作は未検証。MLBB変更なし。
+- **公開**：[前回最終Pages](https://github.com/zmew/kyavet-site/actions/runs/49677745221)のbuild/report-build-status/deploy成功を確認。独自ドメイン https://kyavet.com/hok/ は直接取得失敗。今回のActions状態は別途確認。
 
 ## 2026-12-16：夏侯惇・項羽の攻略追加
 
